@@ -8,6 +8,21 @@ A customized version of Candy Crush in which 2 players compete remotely over the
 
 # Demo Snapshots
 
+P1 playing the game at timestamp **a**:
+![p1_a](https://github.com/matthew-liu/PVPCandyCrush/blob/master/demo_snapshots/pvp1.png)
+
+P2 playing the game at timestamp **a**:
+![p2_a](https://github.com/matthew-liu/PVPCandyCrush/blob/master/demo_snapshots/p2_a.png)
+
+P1 playing the game at timestamp **b**:
+![p1_b](https://github.com/matthew-liu/PVPCandyCrush/blob/master/demo_snapshots/pvp2.png)
+
+P2 playing the game at timestamp **b**:
+![p2_b](https://github.com/matthew-liu/PVPCandyCrush/blob/master/demo_snapshots/p2_b.png)
+
+# Prerequisites
+[GTK+](https://www.gtk.org/) must be pre-installed on your computer.
+
 # Installing
 1. Clone the entire repo to your desktop (one for each player).
 2. run `$ make` in the root directory of the cloned repo.
